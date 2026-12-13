@@ -7,6 +7,7 @@ LocalHost is a responsive, single-page professional portfolio website that showc
 
 ## Live site
 https://yagillson.github.io/localhost-portfolio/
+https://seventeenasstha.github.io/localhost-portfolio/
 
 ## Features
 - **FR1 Dark mode toggle (`click`):** When the user clicks the Dark mode button, JavaScript adds or removes the `dark` class from the body to switch between light and dark mode. The button text also changes based on the current mode.
